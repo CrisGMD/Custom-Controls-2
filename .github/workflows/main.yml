@@ -1,0 +1,26 @@
+name: Build Custom Controls
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Mod
+        uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          target: Android64
+
+      - name: Upload Mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: Custom-Controls-Android64
+          path: ${{ steps.build.outputs.build-output }}
