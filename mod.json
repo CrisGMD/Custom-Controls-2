@@ -1,0 +1,11 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "crismgd.custom-controls",
+  "name": "Custom Controls",
+  "version": "v1.0.0",
+  "developer": "CrisGMD",
+  "description": "Personaliza tus controles, teclas y perfiles en Geometry Dash."
+}
